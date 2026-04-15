@@ -1,0 +1,27 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Tue Apr  7 16:07:50 2026
+# Process ID         : 9184
+# Current directory  : C:/Users/ISHAN/AppData/Roaming/Xilinx/Vivado
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent11292
+# Log file           : C:/Users/ISHAN/AppData/Roaming/Xilinx/Vivado/vivado.log
+# Journal file       : C:/Users/ISHAN/AppData/Roaming/Xilinx/Vivado\vivado.jou
+# Running On         : ISHAN
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 19045
+# Processor Detail   : Intel(R) Core(TM) i3-6006U CPU @ 2.00GHz
+# CPU Frequency      : 1992 MHz
+# CPU Physical cores : 2
+# CPU Logical cores  : 4
+# Host memory        : 12794 MB
+# Swap memory        : 17532 MB
+# Total Virtual      : 30326 MB
+# Available Virtual  : 26964 MB
+#-----------------------------------------------------------
+start_gui
+open_project E:/Ishan_vivao/camera_sim.xpr
+update_compile_order -fileset sources_1
+archive_project C:/Users/ISHAN/Downloads/camera_sim.xpr.zip -temp_dir C:/Users/ISHAN/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-9184-ISHAN -force -exclude_run_results -include_local_ip_cache -include_config_settings
